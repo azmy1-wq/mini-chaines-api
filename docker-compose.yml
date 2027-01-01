@@ -1,0 +1,8 @@
+services:
+  app:
+    build: .
+    command: ["node", "server/server.js", "--demo"]
+    ports: ["3000:3000"]
+    volumes: ["data:/app/data"]
+volumes:
+  data:
